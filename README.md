@@ -23,3 +23,4 @@ Buka aplikasi → tab Alarm → Pengaturan koneksi → pilih Demo → Simpan dan
 - Kata sandi MQTT disimpan di SharedPreferences biasa.
 - Font memakai bawaan sistem.
 "# myChick-android" 
+"# myChick-android" 
