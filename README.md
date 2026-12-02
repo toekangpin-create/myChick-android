@@ -22,3 +22,4 @@ Buka aplikasi → tab Alarm → Pengaturan koneksi → pilih Demo → Simpan dan
   Bila build gagal, salin pesan errornya untuk diperbaiki.
 - Kata sandi MQTT disimpan di SharedPreferences biasa.
 - Font memakai bawaan sistem.
+"# myChick-android" 
